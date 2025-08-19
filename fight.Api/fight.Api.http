@@ -1,0 +1,6 @@
+@fight.Api_HostAddress = http://localhost:5120
+
+GET {{fight.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
